@@ -49,12 +49,11 @@ bs.swmconnector.ui.DataQueryForm.prototype.makeItems = function () {
 			}
 		},
 		{
-			type: 'date',
+			type: 'bs_smwconnector_date_picker',
 			name: 'modifiedDate',
 			label: mw.msg( 'bs-smwconnector-dataquery-modified-date-label' ),
 			help: mw.msg( 'bs-smwconnector-dataquery-modified-date-help' ),
 			hidden: true,
-			widget_$overlay: true, // eslint-disable-line camelcase
 			labelAlign: 'top'
 		},
 		{
