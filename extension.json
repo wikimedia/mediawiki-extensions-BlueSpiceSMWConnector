@@ -328,6 +328,7 @@
 		},
 		"ext.BSSMWConnector.dataquery.form": {
 			"scripts": [
+				"ui/formelement/DatePicker.js",
 				"ui/DataQueryForm.js"
 			],
 			"messages": [
@@ -355,7 +356,8 @@
 			],
 			"dependencies": [
 				"ext.forms.formelements.bootstrap",
-				"ext.forms.standalone"
+				"ext.forms.standalone",
+				"ext.oOJSPlus.widgets"
 			]
 		},
 		"ext.BSSMWConnector.decisionoverview.form": {
