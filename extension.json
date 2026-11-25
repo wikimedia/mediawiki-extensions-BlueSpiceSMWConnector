@@ -182,6 +182,9 @@
 		"updateRootPage": {
 			"class": "BlueSpice\\SMWConnector\\Hook\\UpdateRootPageOnSubpageCreation",
 			"services": [ "TitleFactory" ]
+		},
+		"registerMCPTools": {
+			"class": "BlueSpice\\SMWConnector\\Hook\\RegisterMCPTools"
 		}
 	},
 	"Hooks": {
@@ -206,7 +209,8 @@
 		"RevisionDataUpdates": "forceLinksUpdate",
 		"MWStakeGenericTagHandlerInitTags": "registerTags",
 		"PageDeleteComplete": "updateRootPage",
-		"PageMoveComplete": "updateRootPage"
+		"PageMoveComplete": "updateRootPage",
+		"MediaWikiServices": "registerMCPTools"
 	},
 	"ResourceFileModulePaths": {
 		"localBasePath": "resources",
