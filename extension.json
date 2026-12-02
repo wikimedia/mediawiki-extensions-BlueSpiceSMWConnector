@@ -209,6 +209,7 @@
 		"RevisionDataUpdates": "forceLinksUpdate",
 		"MWStakeGenericTagHandlerInitTags": "registerTags",
 		"PageDeleteComplete": "updateRootPage",
+		"PageUndeleteComplete": "updateRootPage",
 		"PageMoveComplete": "updateRootPage",
 		"MediaWikiServices": "registerMCPTools"
 	},
