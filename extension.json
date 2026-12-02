@@ -206,6 +206,7 @@
 		"RevisionDataUpdates": "forceLinksUpdate",
 		"MWStakeGenericTagHandlerInitTags": "registerTags",
 		"PageDeleteComplete": "updateRootPage",
+		"PageUndeleteComplete": "updateRootPage",
 		"PageMoveComplete": "updateRootPage"
 	},
 	"ResourceFileModulePaths": {
