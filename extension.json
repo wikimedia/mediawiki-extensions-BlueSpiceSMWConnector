@@ -205,6 +205,7 @@
 		"BlueSpiceDiscoveryTemplateDataProviderAfterInit": "discovery-skin",
 		"RevisionDataUpdates": "forceLinksUpdate",
 		"PageDeleteComplete": "updateRootPage",
+		"PageUndeleteComplete": "updateRootPage",
 		"PageMoveComplete": "updateRootPage"
 	},
 	"ResourceFileModulePaths": {
