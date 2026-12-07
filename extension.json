@@ -10,7 +10,7 @@
 	],
 	"url": "https://en.wiki.bluespice.com/wiki/Reference:BlueSpiceSMWConnector",
 	"requires": {
-		"MediaWiki": ">= 1.39.0",
+		"MediaWiki": ">= 1.47.0",
 		"extensions": {
 			"BlueSpiceFoundation": ">= 4.3"
 		}
